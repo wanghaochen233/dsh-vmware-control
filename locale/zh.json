@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "VMware 虚拟机控制",
+    "description": "为 DeepSeek 提供直接操控 VMware Workstation 虚拟机的工具：发现、开机、关机、暂停、挂起、重置、快照、截屏、文件传输，以及通过 VMware Tools 在客户机内执行命令。插件会扫描 vmRoots 中的虚拟机，并可用 id、名称或 .vmx 绝对路径操作。客户机命令、文件传输和截屏需要配置 guestUser 和密码凭据引用 guestPasswordRef（或匹配的 guestAccounts 项）；强制关机、重置和恢复快照可能丢失客户机状态。停用插件会移除全部 vm_* 工具。"
+  }
+}
