@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "VMware VM control",
+    "description": "Gives DeepSeek tools to discover, start, stop, pause, suspend, reset, snapshot, screenshot, transfer files to, and run shell commands inside VMware Workstation virtual machines through VMware Tools. VMs come from the configured vmRoots and are addressed by id, name, or absolute .vmx path. Guest shell access, file transfer, and screenshots require guestUser and the credential named by guestPasswordRef (or a matching guestAccounts entry); hard power, reset, and snapshot revert can discard guest state. Turning the plugin off removes all vm_* tools."
+  }
+}
