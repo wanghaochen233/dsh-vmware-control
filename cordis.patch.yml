@@ -1,0 +1,3 @@
+- insert:
+    - id: vm-control
+      name: '@local/dsh-vmware-control'
