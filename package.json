@@ -1,0 +1,50 @@
+{
+  "name": "@local/dsh-vmware-control",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Control VMware Workstation virtual machines from DeepSeek Harness through vmrun and VMware Tools.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "vmware",
+    "vmrun",
+    "virtual-machine"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wanghaochen233/dsh-vmware-control.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wanghaochen233/dsh-vmware-control/issues"
+  },
+  "homepage": "https://github.com/wanghaochen233/dsh-vmware-control#readme",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "dsh": "^0.3.0-rc.5"
+  }
+}
